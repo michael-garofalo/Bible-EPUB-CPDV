@@ -1,4 +1,4 @@
-# Bible-EPUB-CPDV
+# The Sacred Bible — CPDV EPUB
 The Catholic Public Domain Version (CPDV) of the Sacred Bible as a digital book (EPUB)
 
 * [The-Sacred-Bible-CPDV.epub](https://github.com/michael-garofalo/Bible-EPUB-CPDV/releases/download/v2.0.0/The-Sacred-Bible-CPDV.epub)
