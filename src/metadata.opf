@@ -6,9 +6,10 @@
     <dc:contributor id="co">Michael Garofalo (Photics)</dc:contributor>
     <dc:identifier id="uuid_id">urn:uuid:The-Sacred-Bible-Catholic-Public-Domain-Version</dc:identifier>
     <dc:language>en</dc:language>
+    <dc:date>2026-12-25</dc:date>
     <meta refines="#id-1" property="title-type">main</meta>
     <meta refines="#id-1" property="file-as">Sacred Bible, The</meta>
-    <meta property="dcterms:modified" scheme="dcterms:W3CDTF">2026-12-23T03:30:59Z</meta>
+    <meta property="dcterms:modified" scheme="dcterms:W3CDTF">2026-12-25T14:00:46Z</meta>
     <meta property="schema:accessMode">textual</meta>
     <meta property="schema:accessModeSufficient">textual</meta>
     <meta property="schema:accessibilityFeature">tableOfContents</meta>
