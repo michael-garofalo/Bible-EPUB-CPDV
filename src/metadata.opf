@@ -1,0 +1,182 @@
+<?xml version='1.0' encoding='utf-8'?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="uuid_id" version="3.0" xml:lang="en" prefix="calibre: https://calibre-ebook.com">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title id="id-1">The Sacred Bible</dc:title>
+    <dc:creator id="id-3">Ronald L. Conte Jr., translator.</dc:creator>
+    <dc:contributor id="co">Michael Garofalo (Photics)</dc:contributor>
+    <dc:identifier id="uuid_id">urn:uuid:The-Sacred-Bible-Catholic-Public-Domain-Version</dc:identifier>
+    <dc:language>en</dc:language>
+    <meta refines="#id-1" property="title-type">main</meta>
+    <meta refines="#id-1" property="file-as">Sacred Bible, The</meta>
+    <meta property="dcterms:modified" scheme="dcterms:W3CDTF">2026-12-23T03:30:59Z</meta>
+    <meta property="schema:accessMode">textual</meta>
+    <meta property="schema:accessModeSufficient">textual</meta>
+    <meta property="schema:accessibilityFeature">tableOfContents</meta>
+    <meta property="schema:accessibilityFeature">structuralNavigation</meta>
+    <meta property="schema:accessibilityFeature">readingOrder</meta>
+    <meta property="schema:accessibilityHazard">none</meta>
+    <meta property="schema:accessibilitySummary">This digital book contains the text of the Catholic Public Domain Version (CPDV) of the Bible.</meta>
+    <meta refines="#id-3" property="role" scheme="marc:relators">edt</meta>
+    <meta refines="#id-3" property="role" scheme="marc:relators">trl</meta>
+    <meta refines="#co" property="role" scheme="marc:relators">bkd</meta>
+    <meta refines="#co" property="role" scheme="marc:relators">bkp</meta>
+  </metadata>
+  <manifest>
+    <item id="titlepage" href="titlepage.xhtml" media-type="application/xhtml+xml" properties="svg calibre:title-page"/>
+    <item id="id" href="info.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-5" href="01-Genesis.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-4" href="02-Exodus.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-6" href="03-Leviticus.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-7" href="04-Numbers.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-8" href="05-Deuteronomy.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-9" href="06-Joshua.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-10" href="07-Judges.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-11" href="08-Ruth.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-12" href="09-1-Samuel.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-13" href="10-2-Samuel.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-14" href="11-1-Kings.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-15" href="12-2-Kings.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-16" href="13-1-Chronicles.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-17" href="14-2-Chronicles.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-18" href="15-Ezra.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-19" href="16-Nehemiah.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-20" href="17-Tobit.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-21" href="18-Judith.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-22" href="19-Esther.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-24" href="20-Job.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-25" href="21-Psalms.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-26" href="22-Proverbs.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-23" href="23-Ecclesiastes.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-27" href="24-Song-of-Songs.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-28" href="25-Wisdom.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-29" href="26-Sirach.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-31" href="27-Isaiah.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-30" href="28-Jeremiah.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-32" href="29-Lamentations.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-33" href="30-Baruch.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-34" href="31-Ezekiel.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-35" href="32-Daniel.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-36" href="33-Hosea.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-37" href="34-Joel.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-38" href="35-Amos.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-39" href="36-Obadiah.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-40" href="37-Jonah.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-41" href="38-Micah.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-42" href="39-Nahum.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-43" href="40-Habakkuk.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-44" href="41-Zephaniah.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-45" href="42-Haggai.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-46" href="43-Zechariah.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-47" href="44-Malachi.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-48" href="45-1-Maccabees.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-49" href="46-2-Maccabees.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-50" href="47-Matthew.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-51" href="48-Mark.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-52" href="49-Luke.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-53" href="50-John.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-54" href="51-Acts.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-55" href="52-Romans.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-56" href="53-1-Corinthians.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-57" href="54-2-Corinthians.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-58" href="55-Galatians.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-59" href="56-Ephesians.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-60" href="57-Philippians.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-61" href="58-Colossians.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-62" href="59-1-Thessalonians.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-63" href="60-2-Thessalonians.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-64" href="61-1-Timothy.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-65" href="62-2-Timothy.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-66" href="63-Titus.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-67" href="64-Philemon.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-68" href="65-Hebrews.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-69" href="66-James.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-70" href="67-1-Peter.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-71" href="68-2-Peter.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-72" href="69-1-John.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-73" href="70-2-John.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-74" href="71-3-John.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-75" href="72-Jude.xhtml" media-type="application/xhtml+xml"/>
+    <item id="id-76" href="73-Apocalypse.xhtml" media-type="application/xhtml+xml"/>
+    <item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+    <item id="toc" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="id-2" href="main.css" media-type="text/css"/>
+    <item id="cover" href="cover.png" media-type="image/png" properties="cover-image"/>
+  </manifest>
+  <spine toc="toc">
+    <itemref idref="titlepage"/>
+    <itemref idref="id"/>
+    <itemref idref="id-5"/>
+    <itemref idref="id-4"/>
+    <itemref idref="id-6"/>
+    <itemref idref="id-7"/>
+    <itemref idref="id-8"/>
+    <itemref idref="id-9"/>
+    <itemref idref="id-10"/>
+    <itemref idref="id-11"/>
+    <itemref idref="id-12"/>
+    <itemref idref="id-13"/>
+    <itemref idref="id-14"/>
+    <itemref idref="id-15"/>
+    <itemref idref="id-16"/>
+    <itemref idref="id-17"/>
+    <itemref idref="id-18"/>
+    <itemref idref="id-19"/>
+    <itemref idref="id-20"/>
+    <itemref idref="id-21"/>
+    <itemref idref="id-22"/>
+    <itemref idref="id-24"/>
+    <itemref idref="id-25"/>
+    <itemref idref="id-26"/>
+    <itemref idref="id-23"/>
+    <itemref idref="id-27"/>
+    <itemref idref="id-28"/>
+    <itemref idref="id-29"/>
+    <itemref idref="id-31"/>
+    <itemref idref="id-30"/>
+    <itemref idref="id-32"/>
+    <itemref idref="id-33"/>
+    <itemref idref="id-34"/>
+    <itemref idref="id-35"/>
+    <itemref idref="id-36"/>
+    <itemref idref="id-37"/>
+    <itemref idref="id-38"/>
+    <itemref idref="id-39"/>
+    <itemref idref="id-40"/>
+    <itemref idref="id-41"/>
+    <itemref idref="id-42"/>
+    <itemref idref="id-43"/>
+    <itemref idref="id-44"/>
+    <itemref idref="id-45"/>
+    <itemref idref="id-46"/>
+    <itemref idref="id-47"/>
+    <itemref idref="id-48"/>
+    <itemref idref="id-49"/>
+    <itemref idref="id-50"/>
+    <itemref idref="id-51"/>
+    <itemref idref="id-52"/>
+    <itemref idref="id-53"/>
+    <itemref idref="id-54"/>
+    <itemref idref="id-55"/>
+    <itemref idref="id-56"/>
+    <itemref idref="id-57"/>
+    <itemref idref="id-58"/>
+    <itemref idref="id-59"/>
+    <itemref idref="id-60"/>
+    <itemref idref="id-61"/>
+    <itemref idref="id-62"/>
+    <itemref idref="id-63"/>
+    <itemref idref="id-64"/>
+    <itemref idref="id-65"/>
+    <itemref idref="id-66"/>
+    <itemref idref="id-67"/>
+    <itemref idref="id-68"/>
+    <itemref idref="id-69"/>
+    <itemref idref="id-70"/>
+    <itemref idref="id-71"/>
+    <itemref idref="id-72"/>
+    <itemref idref="id-73"/>
+    <itemref idref="id-74"/>
+    <itemref idref="id-75"/>
+    <itemref idref="id-76"/>
+  </spine>
+</package>
